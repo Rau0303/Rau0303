@@ -1,43 +1,44 @@
 ## Rauan Aitanatov
 
-Flutter developer in Astana, Kazakhstan. For over three years I've been building apps for iOS, Android and the web and getting them through App Store and Google Play review. I'm looking for a Senior Flutter role, remote or in Astana.
+Flutter developer in Astana, Kazakhstan. For over three years I've been building apps for iOS, Android and the web and getting them through App Store and Google Play review. I usually own the foundation of an app: architecture and shared packages, error handling, offline mode, tests and CI.
 
-I usually own the foundation of an app: architecture and shared packages, error handling, token refresh, offline mode, tests and CI.
+I'm looking for a Senior Flutter role, remote or in Astana.
 
-### BidPoint
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <img src="assets/one-bidpoint.png" alt="BidPoint: an answer with a link to the law" width="100%"/>
+      <h4>BidPoint</h4>
+      AI assistant for public procurement. I'm the only Flutter developer: mobile app and web admin on five shared packages.<br/><br/>
+      <a href="https://apps.apple.com/kz/app/id6828285837">App Store</a><br/>
+      <a href="https://play.google.com/store/apps/details?id=kz.ipravpro.bidpoint">Google Play</a>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/one-aiway.png" alt="AiWay: an answer with the article and the fine" width="100%"/>
+      <h4>AiWay</h4>
+      AI consultant on traffic rules: names the article and the fine. Guides work without internet.<br/><br/>
+      Launching soon<br/>
+      <a href="https://aiway.ipravpro.kz">aiway.ipravpro.kz</a>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/one-gradus.png" alt="Gradus Store: loyalty card with a QR code" width="100%"/>
+      <h4>Gradus Store</h4>
+      Loyalty app for a chain of 20+ stores. I took it from version 1 to 3.0.<br/><br/>
+      <a href="https://apps.apple.com/kz/app/id6503675883">App Store</a><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.nordtel.gradus">Google Play</a>
+    </td>
+    <td width="25%" valign="top">
+      <img src="assets/one-aspiro.png" alt="Aspiro Trade: a trading signal" width="100%"/>
+      <h4>Aspiro Trade</h4>
+      Real-time crypto signals over WebSocket with paid subscriptions. Freelance.<br/><br/>
+      <a href="https://apps.apple.com/kz/app/id6756765160">App Store</a><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.aspiro.trade">Google Play</a>
+    </td>
+  </tr>
+</table>
 
-An AI assistant for public procurement in Kazakhstan. I'm its only Flutter developer: the mobile app and the web admin share five packages, and answers stream in while the model is still writing. On the [App Store](https://apps.apple.com/kz/app/id6828285837) and [Google Play](https://play.google.com/store/apps/details?id=kz.ipravpro.bidpoint).
+Before these I built AiZhol, an app for railway field workers with offline mode, which was not released. The code of all these apps belongs to the companies, so it isn't public.
 
-<img src="assets/strip-bidpoint.png" alt="BidPoint screens: new chat, an answer with links to the law, light theme" width="520"/>
+**Tools:** Flutter and Dart, BLoC, Clean Architecture, auto_route, Dio and Retrofit, freezed, Drift, Firebase, melos, GitLab CI and GitHub Actions.
 
-### AiWay
-
-An AI consultant on Kazakhstan's traffic rules: describe what happened and it names the article and the fine. Guides to fines, region codes and road situations work without internet. Launching soon, see [aiway.ipravpro.kz](https://aiway.ipravpro.kz).
-
-<img src="assets/strip-aiway.png" alt="AiWay screens: an answer with the article and fine, reference guides, fines" width="520"/>
-
-### Gradus Store
-
-A loyalty app for a chain of 20+ stores, which I took from version 1 to 3.0: a digital loyalty card with a QR discount, a store map, SMS login and push notifications. On the [App Store](https://apps.apple.com/kz/app/id6503675883) and [Google Play](https://play.google.com/store/apps/details?id=com.nordtel.gradus).
-
-<img src="assets/strip-gradus.png" alt="Gradus Store screens: loyalty card with QR code, store map, store list" width="520"/>
-
-### Aspiro Trade
-
-Crypto trading signals in real time over WebSocket, with paid subscriptions in both stores. A freelance project. On the [App Store](https://apps.apple.com/kz/app/id6756765160) and [Google Play](https://play.google.com/store/apps/details?id=com.aspiro.trade).
-
-<img src="assets/strip-aspiro.png" alt="Aspiro Trade screens: a signal, statistics, market" width="520"/>
-
-### Also
-
-AiZhol, an app for railway field workers: mobile and web, offline mode on Drift. Built and tested, not released.
-
-The code of these apps belongs to the companies I built them for, so it isn't public. Screenshots are from the store pages.
-
-### Tools
-
-Flutter and Dart, BLoC, Clean Architecture, auto_route, Dio and Retrofit, freezed, Drift, Firebase, melos, GitLab CI and GitHub Actions.
-
-### Contact
-
-Telegram [@aitanatov](https://t.me/aitanatov), [LinkedIn](https://www.linkedin.com/in/rauan-aitanatov-67306027b/).
+**Contact:** Telegram [@aitanatov](https://t.me/aitanatov) or [LinkedIn](https://www.linkedin.com/in/rauan-aitanatov-67306027b/).
