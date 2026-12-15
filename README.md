@@ -1,3 +1,5 @@
+<img src="assets/banner.svg" alt="Rauan Aitanatov · Flutter Developer" width="100%"/>
+
 ### Hi, I'm Rauan 👋
 
 **Flutter Developer** from Astana, Kazakhstan · 3+ years in mobile · open to remote and Senior Flutter roles.
@@ -22,7 +24,11 @@ I build Flutter apps for iOS, Android and the web and take them all the way to t
 
 ### Stack
 
-`Flutter` `Dart` `BLoC` `Clean Architecture` `Flutter Web` `Dio` `Retrofit` `freezed` `Drift` `Firebase` `WebSocket` `In-App Purchase` `melos` `GitLab CI` `GitHub Actions`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,xcode,figma,git,gitlab,githubactions,vscode" alt="Flutter, Dart, Firebase, Android Studio, Xcode, Figma, Git, GitLab, GitHub Actions, VS Code"/>
+</p>
+
+`BLoC` `Clean Architecture` `Flutter Web` `Dio` `Retrofit` `freezed` `Drift` `WebSocket` `In-App Purchase` `melos`
 
 ### Contact
 
