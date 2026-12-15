@@ -2,7 +2,7 @@
 
 Flutter developer in Astana, Kazakhstan. For over three years I've been building apps for iOS, Android and the web and getting them through App Store and Google Play review. I usually own the foundation of an app: architecture and shared packages, error handling, offline mode, tests and CI.
 
-I'm looking for a Senior Flutter role, remote or in Astana.
+I'm looking for a Flutter role, remote or in Astana.
 
 <table>
   <tr>
