@@ -22,13 +22,7 @@ I build Flutter apps for iOS, Android and the web and take them all the way to t
 
 > Commercial code is private. The repositories here are my own projects and demos.
 
-### Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,xcode,figma,git,gitlab,githubactions,vscode" alt="Flutter, Dart, Firebase, Android Studio, Xcode, Figma, Git, GitLab, GitHub Actions, VS Code"/>
-</p>
-
-`BLoC` `Clean Architecture` `Flutter Web` `Dio` `Retrofit` `freezed` `Drift` `WebSocket` `In-App Purchase` `melos`
+<img src="assets/stack.svg" alt="Tech stack: Flutter, Dart, iOS, Android, Flutter Web, BLoC, Clean Architecture, melos, freezed, Dio, Retrofit, Drift, Firebase, WebSocket, tests, GitLab CI, GitHub Actions, Figma, App Store, Google Play, In-App Purchase" width="100%"/>
 
 ### Contact
 
