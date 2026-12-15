@@ -33,3 +33,4 @@ I build Flutter apps for iOS, Android and the web and take them all the way to t
 ### Contact
 
 - Telegram: [@aitanatov](https://t.me/aitanatov)
+- LinkedIn: [Rauan Aitanatov](https://www.linkedin.com/in/rauan-aitanatov-67306027b/)
