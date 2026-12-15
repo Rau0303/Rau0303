@@ -11,16 +11,32 @@ I build Flutter apps for iOS, Android and the web and take them all the way to t
 - **Quality:** unit and widget tests, strict analysis, CI checks before every build
 - **Release:** publishing, in-app purchases, passing App Review
 
-### What I've built
+### Apps I've shipped
 
-| Product | What it is | My part |
-|---|---|---|
-| **BidPoint** | AI assistant for public procurement in Kazakhstan | Sole Flutter developer: mobile app and web admin on 5 shared packages, streamed AI answers |
-| **AiZhol** | App for railway field workers | Main developer: mobile and web, offline mode on Drift, a shared network layer |
-| **Gradus Store** | Loyalty app for a chain of 20+ stores | Took it from v1 to v3.0: digital loyalty card, QR discount, OTP login, push notifications |
-| **Aspiro Trade** | Trading-signals app | Real-time WebSocket feed, paid subscriptions on both stores, sign-in with Google and Apple |
+<img src="assets/apps/bidpoint.png" alt="BidPoint: AI assistant for public procurement" width="100%"/>
 
-> Commercial code is private. The repositories here are my own projects and demos.
+<p align="center">
+  <a href="https://apps.apple.com/kz/app/id6828285837">App Store</a> ·
+  <a href="https://play.google.com/store/apps/details?id=kz.ipravpro.bidpoint">Google Play</a>
+</p>
+
+<img src="assets/apps/gradus.png" alt="Gradus Store: loyalty app for a retail chain" width="100%"/>
+
+<p align="center">
+  <a href="https://apps.apple.com/kz/app/id6503675883">App Store</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.nordtel.gradus">Google Play</a>
+</p>
+
+<img src="assets/apps/aspiro.png" alt="Aspiro Trade: real-time crypto trading signals" width="100%"/>
+
+<p align="center">
+  <a href="https://apps.apple.com/kz/app/id6756765160">App Store</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.aspiro.trade">Google Play</a>
+</p>
+
+**Also:** AiZhol, an app for railway field workers (mobile and web, offline mode on Drift, a shared network layer). Built and tested, not released.
+
+> Commercial code is private. Screenshots are from the public store pages.
 
 <img src="assets/stack.svg" alt="Tech stack: Flutter, Dart, iOS, Android, Flutter Web, BLoC, Clean Architecture, melos, freezed, Dio, Retrofit, Drift, Firebase, WebSocket, tests, GitLab CI, GitHub Actions, Figma, App Store, Google Play, In-App Purchase" width="100%"/>
 
