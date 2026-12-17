@@ -39,6 +39,10 @@ I'm looking for a Flutter role, remote or in Astana.
 
 Before these I built AiZhol, an app for railway field workers with offline mode, which was not released. The code of all these apps belongs to the companies, so it isn't public.
 
+**Open source:** [swipe_to_confirm](https://pub.dev/packages/swipe_to_confirm), my Flutter package on pub.dev. It's a button you swipe to confirm a payment or a deletion: async confirm with loading, success and failure states, a native iOS look, theming, keyboard and screen reader support. 160/160 pub points. [Code on GitHub](https://github.com/Rau0303/swipe_to_confirm).
+
+<a href="https://pub.dev/packages/swipe_to_confirm"><img src="https://raw.githubusercontent.com/Rau0303/swipe_to_confirm/main/screenshots/looks.gif" alt="swipe_to_confirm in three demo scenes" width="600"/></a>
+
 **Tools:** Flutter and Dart, BLoC, Clean Architecture, auto_route, Dio and Retrofit, freezed, Drift, Firebase, melos, GitLab CI and GitHub Actions.
 
 **Contact:** Telegram [@aitanatov](https://t.me/aitanatov) or [LinkedIn](https://www.linkedin.com/in/rauan-aitanatov-67306027b/).
